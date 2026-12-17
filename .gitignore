@@ -1,0 +1,12 @@
+# Python cache files are generated automatically and do not belong in Git.
+__pycache__/
+*.py[cod]
+
+# Keep local virtual environments out of the repository.
+.venv/
+venv/
+
+# Keep local environment variables and credentials out of Git.
+.env
+.env.*
+!.env.example

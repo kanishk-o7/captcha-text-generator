@@ -1,0 +1,2 @@
+# Pillow creates and draws the CAPTCHA image.
+Pillow>=10.0
