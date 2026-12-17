@@ -18,7 +18,7 @@ A beginner-friendly college project built with Python, Tkinter, and Pillow. The 
 
 **Phase 6 — Refresh and polish:** complete. The New challenge button generates a fresh image, clears the answer field, and resets the feedback message. A copy button copies the current challenge text to the clipboard for demonstration and accessibility during development.
 
-The remaining functionality will be added one small step at a time.
+The project was developed one small step at a time across these six phases.
 
 ## Planned folder structure
 
